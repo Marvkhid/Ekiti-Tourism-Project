@@ -20,7 +20,7 @@ const Footer: React.FC = () => {
             <Link href="/about" className="hover:text-green-800 transition duration-300">
               About Us
             </Link>
-            <Link href="/places" className="hover:text-green-800 transition duration-300">
+            <Link href="/attractions" className="hover:text-green-800 transition duration-300">
               Attractions
             </Link>
             <Link href="/events" className="hover:text-green-800 transition duration-300">
